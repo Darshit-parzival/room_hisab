@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "677115802508",
+    "project_id": "hisab-c776e",
+    "storage_bucket": "hisab-c776e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:677115802508:android:eb939b438e5dfb283e1ca9",
+        "android_client_info": {
+          "package_name": "com.example.room_hisab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVIU3lIErFIiuT9bylElltSbHb8_k1wC4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
